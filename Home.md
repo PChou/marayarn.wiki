@@ -21,6 +21,6 @@ Marayarn支持但不限于：
 - 支持marathon中定义的一部分Constraints（包括CLUSTER/LIKE/UNLIKE/IS/UNIQUE/GROUP_BY），例如
   - node,UNIQUE: 表示实例在所有node上最多只有一个实例
   - node,GROUP_BY: 表示实例按照node分散部署，相当于负载均衡的部署
-
 - 支持动态扩缩容，变更配置
+- 实例挂掉自动重拉
 - 支持yarn的tracking url，AM端有个简单的界面显示状态。AM端也有RESTful接口，可供查询状态信息
