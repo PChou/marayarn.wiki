@@ -154,7 +154,7 @@ http://vm3195:42574/api/app
 
 
 
-| Path        | /api/scale                                           |
+| Path        | /api/app/scale                                           |
 | ----------- | ---------------------------------------------------- |
 | Method      | POST                                                 |
 | QueryString | null                                                 |
@@ -172,7 +172,7 @@ s
 
 用于停止一个应用，所有的实例将结束，AM将退出。从yarn的角度看，应用进入`FINISHED`状态。
 
-| Path        | /api/stop |
+| Path        | /api/app/stop |
 | ----------- | --------- |
 | Method      | POST      |
 | QueryString | null       |
